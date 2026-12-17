@@ -1,0 +1,32 @@
+{
+  "name": "mcp-tape",
+  "version": "0.2.0",
+  "description": "Charles Proxy for AI Agents & MCP — intercept, record, replay, and chaos-test stdio MCP servers",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "mcp-tape": "./dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc && chmod +x dist/cli.js",
+    "dev": "tsc --watch",
+    "test": "npm run build && node --test test/*.test.mjs",
+    "viewer": "node dist/cli.js view"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "proxy",
+    "chaos-testing",
+    "record-replay",
+    "ai-agents",
+    "json-rpc"
+  ],
+  "devDependencies": {
+    "@types/node": "^20.17.0",
+    "typescript": "^5.7.3"
+  }
+}
